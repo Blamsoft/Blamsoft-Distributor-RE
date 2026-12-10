@@ -1,0 +1,81 @@
+-- Distributor Controller
+-- Copyright 2014 Blamsoft, Inc.
+format_version = "1.0"
+
+sample_rate_setup = {
+	native = {
+		22050,
+		44100,
+		48000,
+		88200,
+		96000,
+		192000
+	}
+}
+
+rt_input_setup = {
+	notify = {
+		"/environment/*",
+		"/note_states/*",
+		"/transport/play_pos",
+		"/transport/tempo",
+		"/transport/request_reset_audio",
+		"/custom_properties/*",
+        "/cv_inputs/cv_in_gate/*",
+        "/cv_inputs/cv_in_note/*",
+        "/cv_inputs/cv_in_pitch/*",
+        "/cv_inputs/cv_in_mw/*",
+        "/cv_inputs/cv_in_pressure/*",
+        "/cv_inputs/cv_in_sustain/*",
+        "/cv_inputs/cv_in_voice/*",
+        "/cv_outputs/cv_out_gate_1/*",
+        "/cv_outputs/cv_out_note_1/*",
+        "/cv_outputs/cv_out_pitch_1/*",
+        "/cv_outputs/cv_out_mw_1/*",
+        "/cv_outputs/cv_out_pressure_1/*",
+        "/cv_outputs/cv_out_sustain_1/*",
+        "/cv_outputs/cv_out_gate_2/*",
+        "/cv_outputs/cv_out_note_2/*",
+        "/cv_outputs/cv_out_pitch_2/*",
+        "/cv_outputs/cv_out_mw_2/*",
+        "/cv_outputs/cv_out_pressure_2/*",
+        "/cv_outputs/cv_out_sustain_2/*",
+        "/cv_outputs/cv_out_gate_3/*",
+        "/cv_outputs/cv_out_note_3/*",
+        "/cv_outputs/cv_out_pitch_3/*",
+        "/cv_outputs/cv_out_mw_3/*",
+        "/cv_outputs/cv_out_pressure_3/*",
+        "/cv_outputs/cv_out_sustain_3/*",
+        "/cv_outputs/cv_out_gate_4/*",
+        "/cv_outputs/cv_out_note_4/*",
+        "/cv_outputs/cv_out_pitch_4/*",
+        "/cv_outputs/cv_out_mw_4/*",
+        "/cv_outputs/cv_out_pressure_4/*",
+        "/cv_outputs/cv_out_sustain_4/*",
+        "/cv_outputs/cv_out_gate_5/*",
+        "/cv_outputs/cv_out_note_5/*",
+        "/cv_outputs/cv_out_pitch_5/*",
+        "/cv_outputs/cv_out_mw_5/*",
+        "/cv_outputs/cv_out_pressure_5/*",
+        "/cv_outputs/cv_out_sustain_5/*",
+        "/cv_outputs/cv_out_gate_6/*",
+        "/cv_outputs/cv_out_note_6/*",
+        "/cv_outputs/cv_out_pitch_6/*",
+        "/cv_outputs/cv_out_mw_6/*",
+        "/cv_outputs/cv_out_pressure_6/*",
+        "/cv_outputs/cv_out_sustain_6/*",
+        "/cv_outputs/cv_out_gate_7/*",
+        "/cv_outputs/cv_out_note_7/*",
+        "/cv_outputs/cv_out_pitch_7/*",
+        "/cv_outputs/cv_out_mw_7/*",
+        "/cv_outputs/cv_out_pressure_7/*",
+        "/cv_outputs/cv_out_sustain_7/*",
+        "/cv_outputs/cv_out_gate_8/*",
+        "/cv_outputs/cv_out_note_8/*",
+        "/cv_outputs/cv_out_pitch_8/*",
+        "/cv_outputs/cv_out_mw_8/*",
+        "/cv_outputs/cv_out_pressure_8/*",
+        "/cv_outputs/cv_out_sustain_8/*",
+	}
+}
+
